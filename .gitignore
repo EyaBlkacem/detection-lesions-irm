@@ -1,0 +1,11 @@
+ACR5/
+Groupe_*/
+dataset/
+exploration/
+resultats/
+runs/
+*.zip
+*.jpg
+*.png
+*.pt
+__pycache__/
