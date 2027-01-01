@@ -4,7 +4,7 @@
 
 
 
-## Ce qu'il y a dans votre dataset
+##  dataset
 - 2041 images JPG en niveaux de gris, 226×311 ou 227×311, 9 patientes.
 - Nom : `ACR5_<patiente>_W<phase>_<coupe>.jpg`.
 - W0 à W7 : 8 acquisitions de la même coupe, probablement les temps de l'injection de contraste (à confirmer avec l'enseignante).
