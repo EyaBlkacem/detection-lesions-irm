@@ -2,14 +2,8 @@
 
 > Prototype académique : ne remplace pas un diagnostic médical.
 
-**Rendu : vendredi 1er janvier 2027, sur Google Classroom uniquement (−1 point par jour de retard).**
 
-## Planning
-| Jour | À faire |
-|---|---|
-| Mer. 30 | Étapes 0 à 3 (annotation) |
-| Jeu. 31 | Étapes 4 à 8 (contrôle, entraînement, évaluation) |
-| Ven. 1er | Application, rapport, GitHub, dépôt Classroom |
+
 
 ## Ce qu'il y a dans votre dataset
 - 2041 images JPG en niveaux de gris, 226×311 ou 227×311, 9 patientes.
