@@ -1,6 +1,5 @@
 # Projet 4, sujet 3 : détection de lésions mammaires sur IRM (groupe XX, ACR5)
 
-> Prototype académique : ne remplace pas un diagnostic médical.
 
 
 
