@@ -143,10 +143,4 @@ Créez le dépôt **privé** sur GitHub avant le `push`, et donnez l'accès à l
 ## Chargement du modèle final
 Placez les poids dans `runs/<experience>/weights/best.pt` (YOLO) ou `runs/frcnn/best.pt`, puis lancez l'application.
 
-## Checklist Classroom
-- [ ] `Groupe_XX_ACR5/` : images, labels, cvat_annotations, overlays, data.yaml, annotations.csv, README.md
-- [ ] Code et lien GitHub
-- [ ] Rapport (`RAPPORT.md` complété, exporté en PDF)
-- [ ] Poids du modèle final
-- [ ] Application testée et présentation pour la soutenance
-- [ ] Lien Drive privé accessible à l'enseignante si les fichiers sont lourds (rendu sur Classroom quand même)
+
