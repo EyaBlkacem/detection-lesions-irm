@@ -87,8 +87,7 @@ python 07_train_frcnn.py
 python 06_train_yolo.py ameliore
 ```
 
-Compressez le dossier du projet (avec `dataset/`, sans `.venv`) en `projet.zip` sur votre Drive privé. Dans Colab : Exécution → Modifier le type → GPU.
-```python
+
 from google.colab import drive
 drive.mount('/content/drive')
 !unzip -q /content/drive/MyDrive/projet.zip -d /content/projet
@@ -101,7 +100,6 @@ drive.mount('/content/drive')
 !python 08_evaluer.py val
 !zip -qr /content/drive/MyDrive/resultats.zip runs resultats
 ```
-Si `projet.zip` contient un dossier parent, faites `%cd` dans ce dossier. En cas de « out of memory », réduisez `batch`.
 
 Choix à expliquer à la soutenance :
 | Modèle | Principe | Pourquoi |
