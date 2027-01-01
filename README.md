@@ -87,8 +87,6 @@ python 07_train_frcnn.py
 python 06_train_yolo.py ameliore
 ```
 
-### Sans GPU : Google Colab
-Colab envoie les images chez Google : **demandez d'abord l'accord de l'enseignante**.
 Compressez le dossier du projet (avec `dataset/`, sans `.venv`) en `projet.zip` sur votre Drive privé. Dans Colab : Exécution → Modifier le type → GPU.
 ```python
 from google.colab import drive
