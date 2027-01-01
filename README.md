@@ -13,13 +13,13 @@
 - Certaines images portent du texte incrusté (WW, TR, TE) : ce n'est pas une lésion.
 
 ## Étape 0 : installation
-Décompressez le projet, puis copiez le dossier `ACR5` (les images) à côté des scripts.
+
 ```bash
 python -m venv .venv
 .venv\Scripts\activate          # Linux/Mac : source .venv/bin/activate
 pip install -r requirements.txt
 ```
-Dans `config.py`, remplacez `Groupe_XX` par votre numéro de groupe.
+
 
 ## Étape 1 : exploration (A.1)
 ```bash
